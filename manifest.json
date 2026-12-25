@@ -1,0 +1,9 @@
+{
+  "name": "DokkanBot NEXT",
+  "short_name": "DokkanBot",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050a12",
+  "theme_color": "#050a12",
+  "lang": "ja"
+}
